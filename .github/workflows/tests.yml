@@ -33,7 +33,7 @@ jobs:
 
     steps:
       - name: Check out the repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.5.0
 
       - name: Install Poetry
         shell: bash
@@ -80,7 +80,7 @@ jobs:
     needs: tests
     steps:
       - name: Check out the repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v3.5.0
 
       - name: Install Poetry
         run: |
